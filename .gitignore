@@ -1,0 +1,10 @@
+# Obsidian per-user workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+__pycache__/
